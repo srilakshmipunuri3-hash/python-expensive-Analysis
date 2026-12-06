@@ -1,0 +1,12 @@
+Testing evidence
+Command: python -m unittest -v
+
+test_category_totals ... ok
+test_empty_dataset_boundary ... ok
+test_missing_required_column_boundary ... ok
+test_missing_values_are_filled ... ok
+test_no_valid_amount_boundary ... ok
+test_normal_cleaning_removes_duplicate_and_negative ... ok
+
+Ran 6 tests
+Result: OK (6 passed, 0 failed)

@@ -1,0 +1,16 @@
+expense_id,date,category,amount,description
+E001,2026-11-01,Food,250.0,Lunch
+E002,2026-11-01,Transport,80.0,Bus fare
+E003,2026-11-02,Education,1200.0,Books
+E004,2026-11-02,Food,180.0,Breakfast
+E005,2026-11-03,Shopping,950.0,Clothes
+E006,2026-11-03,Transport,320.0,Auto fare
+E007,2026-11-04,Food,320.0,Dinner
+E008,2026-11-04,Uncategorized,150.0,Snacks
+E009,Not provided,Utilities,600.0,Mobile recharge
+E010,2026-11-05,Education,320.0,Stationery
+E011,2026-11-05,Health,400.0,Medicine
+E012,2026-11-06,Shopping,700.0,College bag
+E013,2026-11-06,Food,250.0,Lunch
+E014,2026-11-07,Transport,0.0,Walk / no cost
+E016,2026-11-08,Utilities,500.0,Electricity share

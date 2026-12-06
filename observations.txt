@@ -1,0 +1,15 @@
+Original row count: 17
+Cleaned row count: 15
+Removed exact duplicate rows: 1
+Removed negative-amount rows: 1
+Missing amount values in raw data: 2
+
+Category totals (INR):
+     category  amount
+     Shopping  1650.0
+    Education  1520.0
+    Utilities  1100.0
+         Food  1000.0
+       Health   400.0
+    Transport   400.0
+Uncategorized   150.0
